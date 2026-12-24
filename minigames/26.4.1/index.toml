@@ -137,6 +137,11 @@ hash = "bf7256025b6bacc37e70234c250ee9d803413b9b4c2fa528499daf96d94391a1"
 metafile = true
 
 [[files]]
+file = "mods/particle-rain.pw.toml"
+hash = "2b07e703def02d55b9f69817114db2d0437117f0f70a88d14bba979735f4b616"
+metafile = true
+
+[[files]]
 file = "mods/placeholder-api.pw.toml"
 hash = "1204fdfb029409f0d60bde5227fafea43d030d7b50dffa8abeea612d16198906"
 metafile = true

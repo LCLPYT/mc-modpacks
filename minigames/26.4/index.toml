@@ -1,0 +1,245 @@
+hash-format = "sha256"
+
+[[files]]
+file = ".mc-option-sync"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = ".modrinth-id"
+hash = "074fcb845ba12b01be8590a90ae668af5277121e3083340df8d29b8bae70b76b"
+
+[[files]]
+file = "config/betterf3.json"
+hash = "f912e676ef54f95f4cb204e695cd0f7653398367ec6ebb0e434e074500ecbf3b"
+
+[[files]]
+file = "config/combat-control/config.toml"
+hash = "8a49186a4e7220b90322a7379ca27e586d7d5a02076e0ea638b6dfa3ed205e0d"
+
+[[files]]
+file = "config/mc-option-sync/config.toml"
+hash = "16b6fa983b95ae9713c924712c91cd8799f60ad3c80cb7e16083b05e88683293"
+
+[[files]]
+file = "config/viafabricplus/settings.json"
+hash = "3c17de580fc3f32702eb684c6ac3929ebb9ef9bef5d5c8d71c281c8a76c250c2"
+
+[[files]]
+file = "config/zoomify.json"
+hash = "599c800b5c2744bb83b972822c2dab5d313963e191872fd94b05be68d6a0dda2"
+
+[[files]]
+file = "credits.txt"
+hash = "22a4032b9b7f6e50a89a4612f8b704de9f67b8169f0046fb466858567392a538"
+
+[[files]]
+file = "icon.png"
+hash = "df0e22092281cc8c0c15da7a17f1ad30d5e1ee5cd2231b256178adf5db88af56"
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "d1baa3277f105b145615790ea6c7f5ad57308a3c5480242dc4d25dfb33b6bfe9"
+metafile = true
+
+[[files]]
+file = "mods/combat-control.pw.toml"
+hash = "cad7f6dcda339ea29984500948471be369c5d8ce7e8eae8324cd3572dbc9e128"
+metafile = true
+
+[[files]]
+file = "mods/controlling.pw.toml"
+hash = "472743ec60998cd7d13f2fad15bcb9666aa5adef139e3345c905f039fdbcc620"
+metafile = true
+
+[[files]]
+file = "mods/coolrain.pw.toml"
+hash = "078de3b65a3b3e03f133c8d6422091388109c373ad5bbc07500d22ae6b46e22b"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "8d60af0abac9e71ecfa0867b28cfd3692af49991258792e9ea343ac8c792f9da"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "b3bf063199b59d1ba40663f913944ecea0c06d0f51403685c75f86ea712a9e32"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "f996947547f69eeda36f88b4d670cade34651c875e1b1ca39ea92a5fddad487c"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
+metafile = true
+
+[[files]]
+file = "mods/fallingleaves.pw.toml"
+hash = "765af1f2ebe3a2bde6c1b9c9dce30c24cd15d05801c87c85c2da9abb83d60c77"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "069d81cab53c0141459ad4d70bcf3e10f17652f24cc62d3b4a0fc2cd2b700871"
+metafile = true
+
+[[files]]
+file = "mods/gamma-utils.pw.toml"
+hash = "8d2935811b8d3b7a0be9973d08e77d3ec7d908f8d0d4a126a1db9779a41b889e"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "ed3f860ddcb96f0e9d3ab01c89f82302316f8afa21d74dc1b45d795c548ad005"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "6111cc8a8cd9eb29f54bbdd81fa2c1ca9c7c2b6816e3936413a8efc822a312ca"
+metafile = true
+
+[[files]]
+file = "mods/kibu.pw.toml"
+hash = "ec375cd28ab0c45ffedec3ca6c0ab00d65f82b5e0644ac7e24bfe1a5fa83537f"
+metafile = true
+
+[[files]]
+file = "mods/krypton.pw.toml"
+hash = "c25f4520bb47c1d22457cda782050c373f1d33d08605720fdf711251890bd150"
+metafile = true
+
+[[files]]
+file = "mods/lambdynamiclights.pw.toml"
+hash = "9d917eb1f34ae0f6d3209010031e6a105139bbe9168da9133f3513752b558126"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "4906072aba45ef0bacdba28be961e73bbcbd4fc66b28365f548e70a998fbeaa1"
+metafile = true
+
+[[files]]
+file = "mods/mc-option-sync.pw.toml"
+hash = "82f0b6a74386b3f18dbdb1471de49ad1f8bb0d9ec8feead7839bb5d4816c7e2f"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "9e06b2fb4e468b1d98296caea63877dda88da40127a197a8fa3191b9e6cec069"
+metafile = true
+
+[[files]]
+file = "mods/notica.pw.toml"
+hash = "bf7256025b6bacc37e70234c250ee9d803413b9b4c2fa528499daf96d94391a1"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "1204fdfb029409f0d60bde5227fafea43d030d7b50dffa8abeea612d16198906"
+metafile = true
+
+[[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "0f889d3ab2f715b91b95bc03639c4981f134060335b5b91bad48f2367f394af8"
+metafile = true
+
+[[files]]
+file = "mods/searchables.pw.toml"
+hash = "714f298bed24682a35bab14cb7c885711d83f01547f19a864b92410695217a7e"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "f28d04fb47f15af9fc3c13fc2637599b4faaf4b5a871c4c96194377c32d60128"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "55a588626ed951aab90a12bf2683ba169d29d7fe6790aab74ce16407346cf1e3"
+metafile = true
+
+[[files]]
+file = "mods/sodium-shadowy-path-blocks.pw.toml"
+hash = "d06377d2c379c219d4143e74933fba97c1a731d1b099e39424bc15fe004e8941"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "5c0e98a448107ea40787cad89ca66320d493999b7a4820b2b2c1712f81074aed"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-remastered.pw.toml"
+hash = "b155bde2a1e9da7d213d35856cf144d6a4c54c77077a9d3ac1e9ad275b40c91b"
+metafile = true
+
+[[files]]
+file = "mods/visuality.pw.toml"
+hash = "6d85ebb4bc055216332e0da104eea50da815590f1e36597d65f858e35500a5a4"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "82ab906b13ddca91868dc285709222d775797d77fc60375ec3f0fa973c9e2526"
+metafile = true
+
+[[files]]
+file = "mods/zoomify.pw.toml"
+hash = "7dfd5aa00203788fa3bd3b50dd5b4f464563278c3e9731f6e33183f1b05da574"
+metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "db66d6e4d70b7de2e640351f3c6c23c0615cea4759f764daf0c77fcf6aff4a34"
+
+[[files]]
+file = "resourcepacks/programmer-art-fix.pw.toml"
+hash = "b3a824355448b88fe0e86fda9bb331eb0f04fbbf45cb81ff90eb1917628b1717"
+metafile = true
+
+[[files]]
+file = "servers.dat"
+hash = "730b25e5f72bdfd92e853c21f1d4d0ee249dedb82de85c91caf04b23eb5e23b9"
+
+[[files]]
+file = "shaderpacks/bliss-shader.pw.toml"
+hash = "8ffd81a5e0b4c3bc2daf0d86714ef56df4beb1ed87a5c41c4e9bbb94a7006bc1"
+metafile = true
+
+[[files]]
+file = "shaderpacks/bsl-shaders.pw.toml"
+hash = "5f41496957343eb8fe9926c4d17959f9eb3f81521ad165182fda69dee2090607"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "49a78441f92ca290d17cbbb288c96e058f5cf34950b459eef79f92d002d7b80a"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-unbound.pw.toml"
+hash = "9367acc0c715d432bc3b99329cddf1f576046b4787679e5c9fcad99614585c5c"
+metafile = true
+
+[[files]]
+file = "shaderpacks/photon-shader.pw.toml"
+hash = "e9112a2da03f65451c8c949331d71b92546bbd75ff78eac554d27f6c41e1ba29"
+metafile = true
+
+[[files]]
+file = "shaderpacks/rethinking-voxels.pw.toml"
+hash = "0a3f01f56afd065dc65dffb073b4fc5f9ae031aaef08d95d9df92e0093ac8504"
+metafile = true
+
+[[files]]
+file = "shaderpacks/shrimple.pw.toml"
+hash = "79733fc3a9a56bf32a40b4d79e4095747e0d010688887c76cc7a1e7db206d30a"
+metafile = true
+
+[[files]]
+file = "shaderpacks/solas-shader.pw.toml"
+hash = "dd65f06a03b8f4cb4a176530e49b39680df915d49e60375882a5870659759691"
+metafile = true

@@ -1,0 +1,13 @@
+name = "Combat Control"
+filename = "combat-control-1.14.0+26.4.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WJyo6fB5/versions/wxyItu1Z/combat-control-1.14.0%2B26.4.1.jar"
+hash-format = "sha512"
+hash = "52fac068af368b92b2e5c2a1b375038e83667a337f00167b012f6226e5e5e0643511d3c57e9ff4dab90ab91debce370be8cbe0fc9241acd1b32adb1640389a88"
+
+[update]
+[update.modrinth]
+mod-id = "WJyo6fB5"
+version = "wxyItu1Z"

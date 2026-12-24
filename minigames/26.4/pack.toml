@@ -1,0 +1,16 @@
+name = "LCLP's MiniGame Pack"
+author = "LCLP"
+version = "1.20.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "e5684dc9a580e38a34fe145ffeaa457cd6a8570e8c151a801464b2c1f3efb2fd"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.4.1"
+
+[options]
+acceptable-game-versions = ["26.4"]

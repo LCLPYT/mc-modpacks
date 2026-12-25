@@ -1,13 +1,13 @@
 name = "Notica"
-filename = "notica-2.1.0+26.4.jar"
+filename = "notica-2.1.1+26.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/1y46lDNS/versions/3gAfXxxi/notica-2.1.0%2B26.4.jar"
+url = "https://cdn.modrinth.com/data/1y46lDNS/versions/vNUhNZ2P/notica-2.1.1%2B26.4.jar"
 hash-format = "sha512"
-hash = "e6a5f8fb9c3f2b390455212ea1452ff15bd1fac91ac1a2deafb0eb8820344cad462cf66757a79beedba5021cde8ecc855beec65ce25308a22aa06d026346a069"
+hash = "47c6fb2285c31bb8af1a80cbf2b458664a647d05c16f7da3d03df2b1e7774914eaff995025c8efd22bf954cf0e9543b17d1638d8e40980a2184f0333ab7fc422"
 
 [update]
 [update.modrinth]
 mod-id = "1y46lDNS"
-version = "3gAfXxxi"
+version = "vNUhNZ2P"

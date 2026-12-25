@@ -133,7 +133,7 @@ metafile = true
 
 [[files]]
 file = "mods/notica.pw.toml"
-hash = "bf7256025b6bacc37e70234c250ee9d803413b9b4c2fa528499daf96d94391a1"
+hash = "a21fb1c673743c46e99eb84cec606044feb65d57da148b0a4ae16bdb78379e94"
 metafile = true
 
 [[files]]

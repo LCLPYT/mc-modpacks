@@ -1,0 +1,16 @@
+name = "LCLP's Builder Utils Pack"
+author = "LCLP"
+version = "1.17.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "0cae7f04464b82aec2bfbddbd37c1b9deea572c2d3857e0bf70580bc61ef53f8"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.4.1"
+
+[options]
+acceptable-game-versions = ["26.4"]

@@ -1,0 +1,15 @@
+name = "game-map-utils"
+filename = "game-map-utils-0.4.4+26.4.jar"
+side = "both"
+
+[download]
+url = "https://github.com/LCLPYT/game-map-utils/releases/download/0.4.4%2B26.4/game-map-utils-0.4.4%2B26.4.jar"
+hash-format = "sha256"
+hash = "1146ffab8cccfe5e9f2b6c737c240917f153bb2a753c2e4cccd32da857b7919c"
+
+[update]
+[update.github]
+branch = "26.4"
+regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
+slug = "LCLPYT/game-map-utils"
+tag = "0.4.4+26.4"

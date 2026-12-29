@@ -1,0 +1,13 @@
+name = "Programmer Art Fix"
+filename = "ProgrammerArtFix-26.4.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/d1nRD7RG/versions/R1g71gNV/ProgrammerArtFix-26.4.zip"
+hash-format = "sha512"
+hash = "78237ded99b2dc47f2031bea0be78443eb6ea02b9388fd7ac8ccc37e6729fa46d3d2f1d2366a2cd281dd1768265e0cb0f97ea0b042b35631abc08670217e74d7"
+
+[update]
+[update.modrinth]
+mod-id = "d1nRD7RG"
+version = "R1g71gNV"

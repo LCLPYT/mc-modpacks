@@ -1,0 +1,15 @@
+name = "kibu-world-api"
+filename = "kibu-world-api-0.10.0+26.4.jar"
+side = "both"
+
+[download]
+url = "https://github.com/LCLPYT/kibu-world-api/releases/download/0.10.0%2B26.4/kibu-world-api-0.10.0%2B26.4.jar"
+hash-format = "sha256"
+hash = "e39f0131856522eb0231a4293c49da73bc9725be6b7b84ae122b811d21e47a9b"
+
+[update]
+[update.github]
+branch = "26.4"
+regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
+slug = "LCLPYT/kibu-world-api"
+tag = "0.10.0+26.4"

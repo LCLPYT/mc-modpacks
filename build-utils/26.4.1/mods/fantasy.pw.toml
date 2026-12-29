@@ -1,0 +1,15 @@
+name = "fantasy"
+filename = "fantasy-0.8.5+26.4.jar"
+side = "both"
+
+[download]
+url = "https://github.com/NucleoidMC/fantasy/releases/download/v0.8.5%2B26.4/fantasy-0.8.5%2B26.4.jar"
+hash-format = "sha256"
+hash = "401e6eecc920771a248835776955f609a5e26ec9aa50287904ae8a620ea91d58"
+
+[update]
+[update.github]
+branch = "main"
+regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
+slug = "NucleoidMC/fantasy"
+tag = "v0.8.5+26.4"

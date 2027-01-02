@@ -45,7 +45,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "8de035f39c4627c958733f4db3ba9849dc5498cce4b9741efc22350f59d22ddf"
+hash = "b6f5477a640b830758b4d626df97530dbe6fa71177447498027adb57acb3b907"
 metafile = true
 
 [[files]]
@@ -60,7 +60,7 @@ metafile = true
 
 [[files]]
 file = "mods/coolrain.pw.toml"
-hash = "078de3b65a3b3e03f133c8d6422091388109c373ad5bbc07500d22ae6b46e22b"
+hash = "2ebbc2ad9a539e389592cd9cf44ccfa7792cb9346b4908b0470341ea915fba64"
 metafile = true
 
 [[files]]
@@ -70,7 +70,7 @@ metafile = true
 
 [[files]]
 file = "mods/dbtools.pw.toml"
-hash = "1bc24f002bf52b7515e977dd4ecb3894c090c82828be2820154e52f83da83cd3"
+hash = "c3b3ccacca5970a5c5bdbff145c782920eb9fda0a9c2913aaa7f2fe8b5d37b55"
 metafile = true
 
 [[files]]
@@ -115,7 +115,7 @@ metafile = true
 
 [[files]]
 file = "mods/game-map-utils.pw.toml"
-hash = "c8afc6dbd5d79af6c53f5f886c7dadda49478eadb33219164e6503301a53dc9d"
+hash = "211efd68d44ee6b297346aefb6216f406951fd0e6f52520206df42293981521e"
 metafile = true
 
 [[files]]
@@ -165,12 +165,12 @@ metafile = true
 
 [[files]]
 file = "mods/mc-option-sync.pw.toml"
-hash = "82f0b6a74386b3f18dbdb1471de49ad1f8bb0d9ec8feead7839bb5d4816c7e2f"
+hash = "164e09552f361139379a555a4681a3819cf91a3bf58ee4fa6dd581478a10eb38"
 metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "9e06b2fb4e468b1d98296caea63877dda88da40127a197a8fa3191b9e6cec069"
+hash = "a5c3782d9813611207f3c3fa03389531d3728372c30a69ff8091f9e4158959e1"
 metafile = true
 
 [[files]]
@@ -195,7 +195,7 @@ metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-hash = "0f889d3ab2f715b91b95bc03639c4981f134060335b5b91bad48f2367f394af8"
+hash = "4009fa71ea3ec73c45c21a2fb2de4cb0abe5fb9df602b391ff957c8243061c14"
 metafile = true
 
 [[files]]
@@ -215,7 +215,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-shadowy-path-blocks.pw.toml"
-hash = "d06377d2c379c219d4143e74933fba97c1a731d1b099e39424bc15fe004e8941"
+hash = "fd772b90f6f6524cf7f5a6155a04e91516ceaeeb8e8751167ba5b171d868c5a4"
 metafile = true
 
 [[files]]
@@ -226,6 +226,11 @@ metafile = true
 [[files]]
 file = "mods/sound-physics-remastered.pw.toml"
 hash = "b155bde2a1e9da7d213d35856cf144d6a4c54c77077a9d3ac1e9ad275b40c91b"
+metafile = true
+
+[[files]]
+file = "mods/the-mighty-architectury.pw.toml"
+hash = "10c7e7474a2ce9b807ed377854a681d1ada4b208ce5dc6743f0aaa477e761612"
 metafile = true
 
 [[files]]
@@ -268,7 +273,7 @@ hash = "730b25e5f72bdfd92e853c21f1d4d0ee249dedb82de85c91caf04b23eb5e23b9"
 
 [[files]]
 file = "shaderpacks/bliss-shader.pw.toml"
-hash = "8ffd81a5e0b4c3bc2daf0d86714ef56df4beb1ed87a5c41c4e9bbb94a7006bc1"
+hash = "58a756d66526bacc4f378c15a6320714ff881a1d23c33539115471e5656c89bb"
 metafile = true
 
 [[files]]

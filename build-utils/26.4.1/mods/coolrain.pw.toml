@@ -1,13 +1,13 @@
 name = "Cool Rain"
-filename = "coolrain-1.4.0-26.4.jar"
+filename = "coolrain-1.4.0-26.4.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/iDyqnQLT/versions/1fieGVZY/coolrain-1.4.0-26.4.jar"
+url = "https://cdn.modrinth.com/data/iDyqnQLT/versions/LKod00UF/coolrain-1.4.0-26.4.1.jar"
 hash-format = "sha512"
-hash = "531b9aee8a293b7a67fec414c2ab0b701624ca9e393538a03050068bdc2f570e8a330895060d01e92e182b3ae42c978878fe3293b3472811cbdbc686ce2fa720"
+hash = "c20c9281319f12daddf1e17b2a5c3bca98d425039bbe02fb7c264dedd2667b66122d4ee47332ab19a7632d0fa024dab4d97b269f297f3708706c3e630cba22f9"
 
 [update]
 [update.modrinth]
 mod-id = "iDyqnQLT"
-version = "1fieGVZY"
+version = "LKod00UF"

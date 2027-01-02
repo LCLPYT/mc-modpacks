@@ -1,15 +1,15 @@
 name = "mc-option-sync"
-filename = "mc-option-sync-0.2.0+26.2.jar"
+filename = "mc-option-sync-0.4.0+26.2.jar"
 side = "both"
 
 [download]
-url = "https://github.com/LCLPYT/mc-option-sync/releases/download/0.2.0%2B26.2/mc-option-sync-0.2.0%2B26.2.jar"
+url = "https://github.com/LCLPYT/mc-option-sync/releases/download/0.4.0%2B26.2/mc-option-sync-0.4.0%2B26.2.jar"
 hash-format = "sha256"
-hash = "36ad4e86cbb4fe86e8b6afcafcbc2062b5f258de14d6bf95babec69668f80f42"
+hash = "bed7239afb71b51b82c17367a1108d7a62fc520d1d3cfd22af7b0e95d9a90c7b"
 
 [update]
 [update.github]
 branch = "26.2"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "LCLPYT/mc-option-sync"
-tag = "0.2.0+26.2"
+tag = "0.4.0+26.2"

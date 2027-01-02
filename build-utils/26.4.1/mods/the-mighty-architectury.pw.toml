@@ -1,0 +1,13 @@
+name = "The Mighty Architectury"
+filename = "mightyarchitect-3.3.0+mc26.4.1-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/FDYDUHRw/versions/mMcNbvKL/mightyarchitect-3.3.0%2Bmc26.4.1-fabric.jar"
+hash-format = "sha512"
+hash = "eea69016114403063661542b9408bebb09c7753f5b0f95b3d2bbbc935d9e6f1d547a40759e2a074a8f18fa852d80bc01f99b414369cfead547f22c819d66ef0b"
+
+[update]
+[update.modrinth]
+mod-id = "FDYDUHRw"
+version = "mMcNbvKL"

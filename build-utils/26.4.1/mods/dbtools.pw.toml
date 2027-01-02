@@ -1,13 +1,13 @@
 name = "DBTools for Axiom"
-filename = "DBTools-2.6.0+MC26.4-AX6.2.1.jar"
+filename = "DBTools-2.7.0+MC26.4-AX6.2.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/6SWRzDjk/versions/d1mXe0KS/DBTools-2.6.0%2BMC26.4-AX6.2.1.jar"
+url = "https://cdn.modrinth.com/data/6SWRzDjk/versions/9NTxW8Z6/DBTools-2.7.0%2BMC26.4-AX6.2.1.jar"
 hash-format = "sha512"
-hash = "e7bb6e7151aaa060b1e59e9703ff057c76ac0f7472456031d503c7b392ac7a290af5eb6d746e1a5843fb84ebf6b7c1189ed6f2ea26c97c6bde6d24d1f6969001"
+hash = "abbaffa31441e95c5939168bbeb33d5005b335215b67c5b8c65fcf2e2037dd5ffcda741fd6a6f8ac863424e32da169c556235979d327f3c0d2175a613b9b6628"
 
 [update]
 [update.modrinth]
 mod-id = "6SWRzDjk"
-version = "d1mXe0KS"
+version = "9NTxW8Z6"

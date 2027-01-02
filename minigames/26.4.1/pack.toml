@@ -1,12 +1,12 @@
 name = "LCLP's MiniGame Pack"
 author = "LCLP"
-version = "1.20.1"
+version = "1.21.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "2a49bea887d47a184efc73d157c6d678ffce2f70b434b919ff2a29ed21dbfd14"
+hash = "232f5edfc33b390b0551ad0bc31a0596764d94cecbb9bb67d24bcdd8d8203cb6"
 
 [versions]
 fabric = "0.20.1"

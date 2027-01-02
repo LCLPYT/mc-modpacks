@@ -1,13 +1,13 @@
 name = "Bliss Shaders"
-filename = "Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip"
+filename = "Bliss_v3.0.0_(Chocapic13_Shaders_edit).zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/ZvMtQlho/versions/kC2Y8q1P/Bliss_v2.1.2_%28Chocapic13_Shaders_edit%29.zip"
+url = "https://cdn.modrinth.com/data/ZvMtQlho/versions/kqBBSQP8/Bliss_v3.0.0_%28Chocapic13_Shaders_edit%29.zip"
 hash-format = "sha512"
-hash = "dafc60be4980ec40f40edc0f2625cb0976f3c9ce5ed86383146a120480826bb1de70ef5e38b7f1437294ed4d38c6ef3c82ebef0ae4e00b8cee165788c9c18280"
+hash = "8c9fc6a8569b126212a8be73304be894f4f3c995163608387383e22a2696ee5cfd8240cdc3140e09da608ec0cb478cb15ee4e872301d3247faa644822a4b226d"
 
 [update]
 [update.modrinth]
 mod-id = "ZvMtQlho"
-version = "kC2Y8q1P"
+version = "kqBBSQP8"
